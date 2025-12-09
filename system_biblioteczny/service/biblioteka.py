@@ -15,6 +15,7 @@ class Biblioteka:
     def wypozycz(self, publikacja: Publikacja, uzytkownik: Uzytkownik):
         self.wypozyczone[uzytkownik].append(publikacja)
 
+
     def oddaj(self, publikacja: Publikacja, uzytkownik: Uzytkownik):
         self.wypozyczone[uzytkownik].remove(publikacja)
 
