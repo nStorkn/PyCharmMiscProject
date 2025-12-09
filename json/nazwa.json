@@ -1,0 +1,12 @@
+{
+  "osoby": [
+    {
+      "Imie": "Klaudia",
+      "wiek": 44
+    },
+    {
+      "Imie": "Mateusz",
+      "wiek": 12
+    }
+  ]
+}
